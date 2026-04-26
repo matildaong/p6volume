@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volume Manipulative - Cuboid Water Container</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Volume Manipulative: Water Height Explorer</h1>
+        <p class="subtitle">Explore how base area affects water height in cuboid containers</p>
+        
+        <div class="cuboids-wrapper">
+            <!-- Cuboid 1 -->
+            <div class="cuboid-section">
+                <h2>Cuboid 1</h2>
+                
+                <div class="controls">
+                    <div class="control-group">
+                        <label for="width1">Width (cm):</label>
+                        <input type="range" id="width1" min="5" max="30" value="10" step="1">
+                        <span class="value-display" id="width1-val">10</span>
+                    </div>
+                    
+                    <div class="control-group">
+                        <label for="depth1">Depth (cm):</label>
+                        <input type="range" id="depth1" min="5" max="30" value="10" step="1">
+                        <span class="value-display" id="depth1-val">10</span>
+                    </div>
+                    
+                    <div class="control-group">
+                        <label for="capacity1">Container Height (cm):</label>
+                        <input type="range" id="capacity1" min="10" max="50" value="30" step="1">
+                        <span class="value-display" id="capacity1-val">30</span>
+                    </div>
+                    
+                    <div class="control-group">
+                        <label for="volume1">Water Volume (cm³):</label>
+                        <input type="range" id="volume1" min="0" max="1000" value="500" step="10">
+                        <span class="value-display" id="volume1-val">500</span>
+                    </div>
+                </div>
+                
+                <div class="info-panel">
+                    <p><strong>Base Area:</strong> <span id="basearea1">100</span> cm²</p>
+                    <p><strong>Water Height:</strong> <span id="height1">5</span> cm</p>
+                    <p><strong>Water Volume:</strong> <span id="displayvolume1">500</span> cm³</p>
+                </div>
+                
+                <div class="visualization">
+                    <div class="cuboid" id="cuboid1">
+                        <div class="water" id="water1"></div>
+                        <div class="height-marker" id="marker1"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Cuboid 2 -->
+            <div class="cuboid-section">
+                <h2>Cuboid 2</h2>
+                
+                <div class="controls">
+                    <div class="control-group">
+                        <label for="width2">Width (cm):</label>
+                        <input type="range" id="width2" min="5" max="30" value="15" step="1">
+                        <span class="value-display" id="width2-val">15</span>
+                    </div>
+                    
+                    <div class="control-group">
+                        <label for="depth2">Depth (cm):</label>
+                        <input type="range" id="depth2" min="5" max="30" value="15" step="1">
+                        <span class="value-display" id="depth2-val">15</span>
+                    </div>
+                    
+                    <div class="control-group">
+                        <label for="capacity2">Container Height (cm):</label>
+                        <input type="range" id="capacity2" min="10" max="50" value="30" step="1">
+                        <span class="value-display" id="capacity2-val">30</span>
+                    </div>
+                    
+                    <div class="control-group">
+                        <label for="volume2">Water Volume (cm³):</label>
+                        <input type="range" id="volume2" min="0" max="1000" value="500" step="10">
+                        <span class="value-display" id="volume2-val">500</span>
+                    </div>
+                </div>
+                
+                <div class="info-panel">
+                    <p><strong>Base Area:</strong> <span id="basearea2">225</span> cm²</p>
+                    <p><strong>Water Height:</strong> <span id="height2">2.22</span> cm</p>
+                    <p><strong>Water Volume:</strong> <span id="displayvolume2">500</span> cm³</p>
+                </div>
+                
+                <div class="visualization">
+                    <div class="cuboid" id="cuboid2">
+                        <div class="water" id="water2"></div>
+                        <div class="height-marker" id="marker2"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
